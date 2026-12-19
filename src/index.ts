@@ -10,4 +10,4 @@ export { FraudzSessionInput, useFraudzPageview } from "./components.js";
 export type { FraudzSessionInputProps } from "./components.js";
 export { loadFraudz, DEFAULT_SRC } from "./loader.js";
 export type { FraudzAction, FraudzOptions, FraudzTag } from "./types.js";
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";

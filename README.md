@@ -152,7 +152,7 @@ the tag outside React.
 
 ## Links
 
-- Docs: https://fraudz.io/docs/install/ · [Tracking](https://fraudz.io/docs/tracking/) · [Consent](https://fraudz.io/docs/consent/)
+- Docs: [React and Next.js](https://fraudz.io/docs/libraries/#react) · [Install](https://fraudz.io/docs/install/) · [Tracking](https://fraudz.io/docs/tracking/) · [Consent](https://fraudz.io/docs/consent/)
 - Server libraries: [Python](https://github.com/fraudz-io/fraudz-python) · [PHP](https://github.com/fraudz-io/fraudz-php) · [Node.js](https://github.com/fraudz-io/fraudz-nodejs)
 - News: [@fraudz_io on X](https://x.com/fraudz_io) · Support: hello@fraudz.io
 

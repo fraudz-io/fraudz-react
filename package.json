@@ -1,6 +1,6 @@
 {
   "name": "fraudz-react",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Official React bindings for Fraudz: load the Fraudz tag in React and Next.js apps, track leads, pass the session to your server and react to AI bot, fake lead and click fraud decisions.",
   "keywords": [
     "fraudz",
